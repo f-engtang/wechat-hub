@@ -1,0 +1,24 @@
+# Build artifacts (compiled exe is published via GitHub Releases)
+dist/
+build/
+*.spec
+.builddeps/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Runtime / test artifacts
+.testdata/
+selftest.txt
+*.log
+@AutomationLog.txt
+tools/screenshots/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
